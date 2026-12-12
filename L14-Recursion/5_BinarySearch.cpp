@@ -11,10 +11,12 @@ int binarySearch(int *a,int s,int e,int key){
 		return m;
 	}
 	else if(key < a[m]){
-		return binarySearch(a,s,m-1, key);
+		int keyKaIndex = binarySearch(a,s,m-1, key);
+		return keyKaIndex;
 	}
 	else{
-		return binarySearch(a,m+1,e, key);
+		int keyKaIndex = binarySearch(a,m+1,e, key);
+		return keyKaIndex;
 	}
 }
 
